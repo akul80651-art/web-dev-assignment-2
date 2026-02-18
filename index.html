@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Akul Garg | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== GENERAL ===== */
+
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:#f8fafc;
+color:#0f172a;
+}
+
+section{
+padding:80px 12%;
+}
+
+h1{
+font-size:42px;
+}
+
+h2{
+margin-bottom:20px;
+}
+
+/* ===== NAVBAR ===== */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 12%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+position:sticky;
+top:0;
+}
+
+nav a{
+text-decoration:none;
+color:#0f172a;
+margin-left:20px;
+}
+
+/* ===== HERO SPLIT LAYOUT ===== */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.hero-left{
+max-width:500px;
+}
+
+.highlight{
+color:#2563eb;
+font-weight:600;
+}
+
+/* ===== BUTTON ===== */
+
+.btn{
+background:#2563eb;
+color:white;
+padding:12px 20px;
+border-radius:8px;
+display:inline-block;
+margin-top:15px;
+text-decoration:none;
+}
+
+/* ===== SKILLS ===== */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:15px;
+}
+
+.skill{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.skill:hover{
+transform:translateY(-5px);
+}
+
+/* ===== TIMELINE STYLE ABOUT ===== */
+
+.timeline{
+border-left:3px solid #2563eb;
+padding-left:20px;
+}
+
+.timeline p{
+margin:15px 0;
+}
+
+/* ===== FOOTER ===== */
+
+footer{
+text-align:center;
+padding:20px;
+background:white;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div><strong>My Portfolio</strong></div>
+
+<div>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h1>Hello, I'm <span class="highlight">Akul Garg</span></h1>
+
+<p>
+
+B.Tech CSE (Data Science) student at USICT (2024–2028).  
+Aspiring Software Developer currently focused on Data Structures and Algorithms.
+
+</p>
+
+<a class="btn" href="#contact">Contact Me</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="timeline">
+
+<p>🎓 Pursuing B.Tech CSE (Data Science) at USICT.</p>
+
+<p>💻 Aiming to become a professional Software Developer.</p>
+
+<p>🧠 Currently focused on mastering DSA and problem-solving.</p>
+
+<p>🚀 Interested in backend development and scalable systems.</p>
+
+<p>📈 Continuously improving coding skills through practice and projects.</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">Java</div>
+<div class="skill">SQL</div>
+<div class="skill">Data Structures</div>
+<div class="skill">Algorithms</div>
+<div class="skill">Problem Solving</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: <a href= "akulgarg@gmail.com">akulgarg@gmail.com</a></p>
+
+</section>
+
+<footer>
+
+© 2026 Akul Garg
+
+</footer>
+
+</body>
+</html>
